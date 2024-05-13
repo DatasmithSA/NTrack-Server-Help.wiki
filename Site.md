@@ -27,7 +27,7 @@ These are the buttons which appear on a record.
 
 This dialog will display the current details for a registered site.
 
-![](images/data/manage/site/edit.png)
+![](images/data/manage/sites/edit.png)
 
 # Delete
 

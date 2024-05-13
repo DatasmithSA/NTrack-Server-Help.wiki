@@ -2,7 +2,7 @@
 
 * [Home](Home)
 * [Landing Page](Landing-Page)
-* [Log In](Log-In-Dialog)
+* [Log In](Log-In)
 * [Dashboard](Dashboard)
 * Manage
   - [Users](Users)  

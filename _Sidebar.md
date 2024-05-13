@@ -18,5 +18,5 @@
   - [Trips](Trips)
   - [Stops](Stops)
   - [Delivery Notes](Delivery-Notes)
-  - [Sureveys](Surveys)
-  - [Epods](Epods)
+  - [Surveys](Surveys)
+  - [Epod's](Epods)

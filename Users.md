@@ -4,7 +4,7 @@
 
 This screen displays the lists of users registered to the website
 
-![](images/screenshots/tables/users.png)
+![](images/data/manage/users/list.png)
 
 **Notes**
 * Roles Field consists of 7 options

@@ -16,6 +16,7 @@ This screen displays the lists of users registered to the website
 > * General Manager
 > * Administrator
 
+
 The list of roles is sorted from lowest to highest position, the higher position the more options available to the user which will include the preceding role's options.
 
 
@@ -41,18 +42,15 @@ These are the buttons which appear on a record.
 
 # Edit
 
-![](images/buttons/edit.png)
-
 This dialog will display the current details for a registered website user.
 
-![](images/screenshots/dialogs/user_edit.png)
-# PWD
+![](images/data/manage/users/edit.png)
 
-![](images/buttons/pwd.png)
+# PWD
 
 On click of this button the new password dialog will be displayed.
 
-![](images/screenshots/dialogs/reset_password_dialog.png)
+![](images/data/manage/users/password.png)
 
 This dialog will enable user to change the selected user's password.
 
@@ -65,9 +63,9 @@ This dialog will enable user to change the selected user's password.
 
 This button will prompt the delete user dialog:
 
-![](images/screenshots/dialogs/delete_user_dialog.png)
+![](images/data/manage/users/delete.png)
 
-The dialog will display the username of the user you are deleteing.
+The dialog will display the username of the user you are deleting.
 
 **Buttons**
 * Ok Button : Will delete the selected record.

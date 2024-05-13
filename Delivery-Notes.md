@@ -38,7 +38,7 @@ The dialog will display the name of the delivery note you are deleting.
 
 **Buttons**
 * Ok Button : Will delete the selected record.
-* Cancel Button : Will close the user dialog button.
+* Cancel Button : Will close the dialog button.
 
 
 

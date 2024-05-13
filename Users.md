@@ -22,13 +22,9 @@ The list of roles is sorted from lowest to highest position, the higher position
 
 ## Create 
 
-Click button to display the create dialog.
-
-![](images/buttons/create_button.png)
-
 This dialog will display the required fields for a website user.
 
-![](images/screenshots/dialogs/user_create.png)
+![](images/data/manage/users/create.png)
 
 
 **Information**

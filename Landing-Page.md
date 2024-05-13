@@ -1,3 +1,5 @@
+Welcome to the NTrack-Server-Help wiki!
+
 ![](images/logo.png)
 
 This is the initial screen that the user is presented with, the main menu provides several options to the user.

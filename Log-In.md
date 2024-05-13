@@ -1,7 +1,5 @@
 ![](images/logo.png)
 
-#Log In
-
 Login Button :
 
 * This button will prompt the log in dialog, only registered users will be able to log into the system

@@ -1,4 +1,5 @@
-**NTrack Website**
+Welcome to the NTrack-Server-Help wiki!
+
 ![](images/logo.png)
 
 ## List (Data)

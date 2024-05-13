@@ -15,8 +15,8 @@
   - [Device Errors](Device-Errors)
   - [Server Errors](Server-Errors) 
 * Deliveries
-  - (Trips)[Trips]
-  - (Stops)[Stops]
-  - (Delivery Notes)[Delivery-Notes]
-  - (Surveys)[Sureveys]
-  - (Epods)[Epods]
+  - [Trips](Trips)
+  - [Stops](Stops)
+  - [Delivery-Notes](Delivery Notes)
+  - [Sureveys](Surveys)
+  - [Epods](Epods)

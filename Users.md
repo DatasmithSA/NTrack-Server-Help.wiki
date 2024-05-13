@@ -9,12 +9,12 @@ This screen displays the lists of users registered to the website
 **Notes**
 * Roles Field consists of 7 options
 > * None - No role currently assigned
-  * CSR
-  * Transport Supervisor
-  * Debriefer
-  * IT Administrator
-  * General Manager
-  * Administrator
+> * CSR
+> * Transport Supervisor
+> * Debriefer
+> * IT Administrator
+> * General Manager
+> * Administrator
 
 The list of roles is sorted from lowest to highest position, the higher position the more options available to the user which will include the preceding role's options.
 

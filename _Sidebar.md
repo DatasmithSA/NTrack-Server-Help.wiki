@@ -15,3 +15,5 @@
   - [Device Actions](Device-Actions)  
   - [Device Errors](Device-Errors)
   - [Server Errors](Server-Errors) 
+* Deliveries
+  - [User Actions](User-Actions)

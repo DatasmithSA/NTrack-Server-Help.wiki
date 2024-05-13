@@ -1,4 +1,6 @@
-![](images/logo/ok-2.png)
+Welcome to the NTrack-Server-Help wiki!
+
+![](images/logo.png)
 
 ## List (Data)
 

@@ -25,23 +25,6 @@ This dialog will display the details for the selected server error.
 
 ![](images/data/logs/server_errors/view.png)
 
-**Device Error Details**
-* Date Created
-* Error Message
-* Stack Trace
-* Function 
-* Input Content
-* User Name
-* Comments
-* Source App
-* Client Ip Address
-* Request URI
-* Request Verb
-* Worker Threads Running
-* Completion Port Threads Running
-* Total Threads Running
-* Current Thread ID
-
 **Buttons**
 * Cancel Button : Close dialog button.
 
